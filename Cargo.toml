@@ -1,0 +1,18 @@
+[package]
+name = "neo_folder_size"
+version = "0.1.0"
+edition = "2021"
+authors = ["Arman Sergazin <arman@sergazin.com>"]
+description = "TUI application for visual disk space analysis and cleanup"
+license = "MIT"
+repository = "https://github.com/sergazin/neo_folder_size"
+homepage = "https://github.com/sergazin/neo_folder_size"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+walkdir = "2"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+trash = "5"
+crossbeam-channel = "0.5"
+unicode-width = "0.2"
